@@ -16,7 +16,6 @@ _A JS quick reference minus most of the ES6+ pollution!_
 </table>
 
 ### Operator Precedence
-
 |                     |                                  |
 |---------------------|----------------------------------|
 | `. [] () new`       | property, element, function, new
@@ -38,7 +37,6 @@ _A JS quick reference minus most of the ES6+ pollution!_
 
 
 ### Arguments <sup>1.1</sup>
-
 ```js
 arguments[n]
 arguments.callee  // reference to currently executing function; js 1.2
@@ -47,7 +45,6 @@ arguments.length
 
 
 ### Array <sup>1.1</sup>
-
 ```js
 new Array()                          // `[]` preferred since js 1.2
 new Array(size)
@@ -70,10 +67,10 @@ array.unshift(element1, ..)    // shift elements up & insert arg(s) at beginning
 
 
 ### Error <sup>ES3</sup>
-
 ```js
-new Error(optional_message)
-new EvalError(optional_message)       // during `eval()`; use `SyntaxError` instead
+new Error(optional_message)           // other built-in error types inherit from this one
+new AggregateError(optional_message)  // represents multiple errors wrapped in a single one; ES2027
+new EvalError(optional_message)       // during `eval()`; deprecated use `SyntaxError` instead
 new RangeError(optional_message)      // number outside valid range
 new ReferenceError(optional_message)  // illegal reference (undeclared variable)
 new SyntaxError(optional_message)     // syntax error
@@ -85,6 +82,7 @@ error.name        // type of exception (name of constructor)
 error.toString()  // string representation of error
 
 try { throw 'some error' } catch(error) { console.error(error) } finally { console.log('run regardless') }
+// Can `throw` Boolean, Number, Object, or String
 ```
 
 
@@ -121,7 +119,6 @@ Math.tan(n)
 
 
 ### Number <sup>1.1</sup>
-
 ```js
 new Number(value)  // returns `value` wrapped in `Number` object
 Number(value)      // returns `value` as primitive number
@@ -142,7 +139,6 @@ number.toString(radix)   // returns number as string, using optional radix (2-36
 
 
 ### Object
-
 ```js
 new Object()  // `{ }` preferred since js 1.2
 Object()      // identical to `new Object()`; js 1.1
@@ -160,7 +156,6 @@ object = null  // remove object by setting reference to `null`; js 1.1
 
 
 ### String <sup>1.1</sup>
-
 ```js
 new String(value)  // converts & wraps `value` in `String` object
 String(value)      // converts `value` to primitive string
