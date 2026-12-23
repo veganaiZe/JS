@@ -1,10 +1,10 @@
-Javascript Essentials
-=====================
+🦏 Javascript Essentials
+========================
 
 _A JS quick reference minus most of the ES6+ pollution!_
 
 
-### Keywords <sup>ES5.1</sup>
+## 🗝️ Keywords <sup>ES5.1</sup>
 <table>
 <tr> <td>break</td>    <td>do</td>       <td>in</td>         <td>throw</td>     <td>while</td> </tr>
 <tr> <td>case</td>     <td>else</td>     <td>instanceof</td> <td>true</td>      <td>with</td>  </tr>
@@ -15,7 +15,7 @@ _A JS quick reference minus most of the ES6+ pollution!_
 <tr> <td>delete</td>   <td>if</td>       <td>this</td>       <td>void</td>                     </tr>
 </table>
 
-### Operator Precedence
+## ⬇️ Operator Precedence
 |                     |                                  |
 |---------------------|----------------------------------|
 | `. [] () new`       | property, element, function, new
@@ -35,6 +35,22 @@ _A JS quick reference minus most of the ES6+ pollution!_
 | `=>` <sup>ES6</sup> | arrow operator
 | `,`                 | comma operator
 
+
+## ⚙️ Statements
+
+### Switch
+```js
+switch (exp) {
+    case const_exp:
+        ...
+        [break | return]
+    [case const_exp: ...]
+    [default: ...]
+}
+```
+
+
+## 📦 Objects
 
 ### Arguments <sup>1.1</sup>
 ```js
